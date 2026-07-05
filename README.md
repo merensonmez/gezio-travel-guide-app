@@ -9,7 +9,11 @@
 <p align="center">
   <strong>GeziO</strong> is a Turkey travel guide application designed to help users discover places to visit, explore destinations on the map, and plan their trips more easily.
 </p>
-
+<p align="center">
+  <img src="https://play-lh.googleusercontent.com/bV3d7ETBPeTBxWqw16EgFvYSrZA6bumd3AHAr1y7e_sMBbt5Jo3GGXkJjnelEx3Pc5AXtZCvxJWSY945mmFMyoc=w240-h480"
+       alt="GeziO App Icon"
+       width="220">
+</p>
 <p align="center">
   <a href="https://play.google.com/store/apps/details?id=com.merensonmez.turkiyegezileckyerler">
     <img src="https://img.shields.io/badge/Google%20Play-Download-green?style=for-the-badge&logo=googleplay" alt="Google Play">
